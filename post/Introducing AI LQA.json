@@ -1,0 +1,27 @@
+{
+    "date": "Updated on June 6, 2023",
+    "read_time": "2 min read",
+    "author": {
+        "name": "Mohammad Ibrahim",
+        "url": "https://lang-q.com/author/mohammad-ibrahim/"
+    },
+    "title": "Introducing AI LQA",
+    "content": [
+        "Last month, we launchedLokalise AIand early results from our beta customers show that Lokalise AI represents a big step towards the \u00e2\u0080\u009cAI + Human\u00e2\u0080\u009d future of localization. Today we\u00e2\u0080\u0099re doubling down on that future and announcing that we\u00e2\u0080\u0099ve built an AI-powered translation review bot. It\u00e2\u0080\u0099s called AI LQA, and we believe it\u00e2\u0080\u0099ll become a valuable partner to your localization team.",
+        "When we started building AI LQA, we had a number of goals in mind. We wanted to build a tool that could:",
+        "With a bunch of useful features to boot, we\u00e2\u0080\u0099ll be adding many more to AI LQA in the future. Here\u00e2\u0080\u0099s what it can do already.",
+        "If you manage localization, you know\u00a0there are only two options forlanguage quality assurance (LQA):",
+        "Both options require spending hours manually selecting & assigning the review tasks to linguists or translation agencies. And neither are cheap.",
+        "Enter AI LQA. It automatically categorizes errors and suggests corrections using an AI bot. Here\u00e2\u0080\u0099s how it works:",
+        "A quality pillar is in charge of maintaining quality standards at scale. With AI LQA, you can develop a scoreboard for each language so that all quality evaluations take place objectively, with clearly defined rules instead of opinions. Simply download an LQA report once your super-smart (and fast!) bot completes their tasks and get a scorecard for each language to instantly see if they pass your quality standards.",
+        "Want to see specific linguistic errors on a granular level? Click on the detailed report and see their severity per translation.",
+        "",
+        "To allow you to keep terminology consistent across different content buckets. Check which translations aren\u00e2\u0080\u0099t respecting your glossary terms.",
+        "",
+        "",
+        "The private beta program for AI LQA opens today. Register here: https://lokalise.com/ai-lqa",
+        "Register now to try out your new personal localization assistant.",
+        "Stefanos is a Content Marketing Writer at Lokalise. With a background in public management, he's had a somewhat unconventional path to finding a career in B2B tech. His interests include running, reading, writing, cooking, traveling, emerging technologies, and business.",
+        "Stefanos is a Content Marketing Writer at Lokalise. With a background in public management, he's had a somewhat unconventional path to finding a career in B2B tech. His interests include running, reading, writing, cooking, traveling, emerging technologies, and business."
+    ]
+}

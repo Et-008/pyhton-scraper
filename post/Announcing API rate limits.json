@@ -1,0 +1,22 @@
+{
+    "date": "Updated on September 16, 2022",
+    "read_time": "2 min read",
+    "author": {
+        "name": "Mohammad Ibrahim",
+        "url": "https://lang-q.com/author/mohammad-ibrahim/"
+    },
+    "title": "Announcing API rate limits",
+    "content": [
+        "TL;DRWe are introducing rate limiting on ourAPI endpointsfrom 14 September, 2021 \u00e2\u0080\u0094 you'll be able to send up to 6 requests per second. This change is a first step towards supporting concurrent API calls which is a heavily-requested feature. We believe that this will allow us to provide an even better experience for our customers.",
+        "Now, a bit more eloquent explanation.",
+        "Previously we were not rate limiting API requests at all: it was possible to send as many requests as needed. However, only one request at a time was allowed, and many customers were asking to enable concurrency. An important step in introducing this feature is limiting access to all endpoints to6 reqs/secwhich roughly means 1 request every 166 milliseconds (though there are some other factors that we take into consideration). Of course, if you send only two requests within, say, 50ms time frame, both will be served without any issues. You can even send 6 requests one after another with 1ms time delay and everything will work fine, however the seventh request sent in the same 1 second time frame will get rejected.",
+        "This change is applicable to both existing and new endpoints. If you exceed this limit, a429 HTTP status codewill be returned with the body in JSON format:",
+        "We will update all our official API clients shortly to properly handle this error.",
+        "This limit is applied per API tokenandper IP address.",
+        "The new limits will be effective from14 September, 2021\u00e2\u0080\u0094 there won't be any additional grace period. Therefore, we highly encourage you to make sure you are not sending more than 6 requests per second and adjust your API integrations accordingly.",
+        "All customers will also receive several notification emails reminding them to update their API integration code. Even if you don't receive an email, we still recommend checking your integrations code and making sure everything is in order to avoid any unpleasant surprises later.",
+        "If you have any additional questions on the topic, please don't hesitate to reach out to our support team \u00e2\u0080\u0094 we will be happy to assist. Stay tuned!",
+        "Ilya is a lead of content/documentation/onboarding at Lokalise, an IT tutor and author,web developer, and ex-Microsoft/Cisco specialist. His primary programming languages are Ruby, JavaScript, Python, and Elixir. He enjoys coding, teaching people and learning new things. In his free time he writes educational posts,participates in OpenSource projects, goes in for sports and plays music.",
+        "Ilya is a lead of content/documentation/onboarding at Lokalise, an IT tutor and author,web developer, and ex-Microsoft/Cisco specialist. His primary programming languages are Ruby, JavaScript, Python, and Elixir. He enjoys coding, teaching people and learning new things. In his free time he writes educational posts,participates in OpenSource projects, goes in for sports and plays music."
+    ]
+}

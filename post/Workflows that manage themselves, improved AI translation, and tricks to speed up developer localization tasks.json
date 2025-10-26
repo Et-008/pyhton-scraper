@@ -1,0 +1,41 @@
+{
+    "date": "Updated on March 14, 2025",
+    "read_time": "3 min read",
+    "author": {
+        "name": "Arun Elanthamil",
+        "url": "https://lang-q.com/author/arun-elanthamil/"
+    },
+    "title": "Workflows that manage themselves, improved AI translation, and tricks to speed up developer localization tasks",
+    "content": [
+        "We have lots of updates for you (and it\u00e2\u0080\u0099s only February), so let\u00e2\u0080\u0099s cut to the chase.",
+        "First up, localization workflows that manage themselves",
+        "We're excited to announce the release of Lokalise Workflows\u00e2\u0080\u0094no-code workflow templates with multiple steps that you set up once, so tasks run automatically and without delay.",
+        "Lokalise Workflows changes how you manage projects\u00e2\u0080\u0094you barely need to manage them!",
+        "Instead of setting up individual automation for different steps, Lokalise now lets you create multi-step workflows, so you can automate everything in your translation process in one place and on repeat if scheduled to do so.",
+        "Oh, and did we mention, you\u00e2\u0080\u0099ll require ZERO technical expertise?",
+        "",
+        "",
+        "Choose from ready-to-use workflow templates that can be easily customized using dropdown menus and checkboxes. Yes, THAT simple.",
+        "By combining AI translation and translation memory in multi-step workflows, you can speed up the translation process without losing quality, while scheduled handoffs remove delays between translation and review stages, creating a smooth end-to-end localization pipeline.",
+        "Another benefit is the smart content batching functionality. Group content from various projects and places using filters and tags then send for translation in one go\u00e2\u0080\u0094a handy way to avoid minimum fees from language service providers.",
+        "Learn more about Lokalise Workflows",
+        "Lokalise AI now selects the best translations from multiple large language models (Claude, ChatGPT) and machine translation engines to improve the accuracy of your translated content.With a growing number of companies translating with AI\u00e2\u0080\u0094AI translation grew by 533%last year\u00e2\u0080\u0094it's set to become a key part of every company\u00e2\u0080\u0099s localization toolkit.",
+        "Lokalise AI works by selecting the best translation from AI and machine translation engines, including GPT-4o, Claude Sonnet 3.5, DeepL, Google Translate, and Microsoft Translate. It determines which one is the most accurate based on content, context, and language pair.",
+        "Want to know exactly how much you can save with AI translation, and how accurate Lokalise AI is?",
+        "Check out all that\u00e2\u0080\u0099s new with Lokalise AI",
+        "We\u00e2\u0080\u0099ve launched Lokalise Analytics to give you visibility into task progress and team performance, enabling quick identification and resolution of bottlenecks.",
+        "With detailed tracking of translation progress, word counts, and team activity, project managers can:",
+        "Explore all you can track in Lokalise Analytics",
+        "Want to hear our CEO and Product Lead talk about Workflows, Analytics, and AI translation?Watch this 30-minute webinar catchup.",
+        "In addition to the major updates listed above, we've also made several minor updates to Lokalise that will speed up localization processes for developers. These updates include:",
+        "Get access to open-source GitHub actions on all Lokalise paid plans with API access. It\u00e2\u0080\u0099s a drop-in solution with minimal config (~5 lines of code) and allows you to schedule import/exports, and even pair with other solutions (for example, to automatically merge pull requests with updated translations).See the documentation.",
+        "Subscribe to our newsletterto stay up to date on the latest localization news and product updates.",
+        "",
+        "Meet Rachel, our Content Manager and Lead Copywriter, who pivoted from advertising to SaaS and has never looked back.",
+        "Born and raised in the UK, Rachel has lived in London, Paris, Buenos Aires, and now Brussels. Through city-hopping, traveling, and her studies in French and Journalism, she\u00e2\u0080\u0099s picked up French and Spanish, and is now inventing her own language with help from her three-year-old daughter: Franglospanish!",
+        "Outside work, Rachel enjoys making (and eating) fresh pasta, drawing, and spending as much time as possible outside, cycling, hiking, or running.",
+        "Meet Rachel, our Content Manager and Lead Copywriter, who pivoted from advertising to SaaS and has never looked back.",
+        "Born and raised in the UK, Rachel has lived in London, Paris, Buenos Aires, and now Brussels. Through city-hopping, traveling, and her studies in French and Journalism, she\u00e2\u0080\u0099s picked up French and Spanish, and is now inventing her own language with help from her three-year-old daughter: Franglospanish!",
+        "Outside work, Rachel enjoys making (and eating) fresh pasta, drawing, and spending as much time as possible outside, cycling, hiking, or running."
+    ]
+}

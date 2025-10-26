@@ -1,0 +1,29 @@
+{
+    "date": "Updated on June 7, 2023",
+    "read_time": "3 min read",
+    "author": {
+        "name": "Arun Elanthamil",
+        "url": "https://lang-q.com/author/arun-elanthamil/"
+    },
+    "title": "Meet Lokalise Apps: the new home of localization apps and integrations",
+    "content": [
+        "Today we\u00e2\u0080\u0099re launching Lokalise Apps, a central hub for all of our existing integrations with your favorite tools, like GitHub, Figma, and Intercom, plus the many apps currently being built.",
+        "It\u00e2\u0080\u0099s the doorway to our platform for your custom integrations, automations, and workflows, where businesses and engineers can enhance their exposure, attract opportunities, and leverage the community of localization specialists who use Lokalise on a daily basis.",
+        "Building an open hub for tools to make localization even more efficient is an important first step in our efforts to build the ecosystem which companies can rely on for all their localization needs.",
+        "We want to make it easier for teams to meet their specific workflow requirements. Any team will now be able to create a customized localization solution by utilizing the power of REST APIs and webhooks.",
+        "Our vision is for a world where choice isn\u00e2\u0080\u0099t limited by language. It may sound lofty, but we truly believe that remarkable things are possible in a world where the language you speak doesn\u00e2\u0080\u0099t hinder your ability to communicate. Using the power of technology, we help thousands of companies realize the full potential of their global business.",
+        "We do this by enabling automations and workflows that simplify, and amplify, their localization efforts, communication, and reach. Over 3000 companies, from Hyundai to Revolut, use Lokalise every day to connect with their customers and prospects in their own languages.",
+        "Like language itself, every organization\u00e2\u0080\u0099s localization efforts have subtle differences and nuances. They have different tech stacks, use cases, and pain points.",
+        "We\u00e2\u0080\u0099ve already builtmore than 50 integrationsand plug-ins in-house for some of the most popular tools used by our customers. Now we\u00e2\u0080\u0099re empowering you to build tools you can use to customize your workspaces and simplify your processes, with the added advantage of helping our community of users do the same.",
+        "An app directory is only as good as the apps within it. That\u00e2\u0080\u0099s where you come in. Any person or company in the localization industry\u00e2\u0080\u0094engineers, service providers, translators\u00e2\u0080\u0094has a place within Lokalise Apps.",
+        "Engineers can now develop custom integrations with any other tool in the world and solve problems for the entire industry. Do you have an idea for a productivity feature? A service that would be amazing to connect with Lokalise? We want to help you realize, build, and share your talent and work.",
+        "Technology partners can leverage Lokalise Apps to attract even more users, by developing plug-ins that seamlessly exchange data between systems. Our users are always looking to optimize their processes, using deeper integrations with additional tools. We partner with companies to ease the workflows of our mutual users and are always open to partnerships which lead to the best possible outcomes for our customers. In turn they can deliver the best possible experience to their customers.",
+        "Here\u00e2\u0080\u0099s some helpful documentation with which you can familiarize yourself before diving in:",
+        "The apps that you build will be published on the Lokalise platform, enhancing your exposure and attracting opportunities to expand and evolve your business. We\u00e2\u0080\u0099ll promote apps built by partners, and lend co-marketing support to new apps, thus creating stickiness and adoption among Lokalise users.",
+        "Developer Pravin Chaudhary developedan extensionto work as a bridge betweenPimcoreand Lokalise for the purpose of automating the entire translation workflow. It reduces delays in the process by enabling users to automatically translate and review content. This eliminates most of the manual steps involved in localization along with receiving a quality translation review service from Lokalise. This app will now be promoted to other Lokalise users to integrate and benefit from.",
+        "\"The motivation and inspiration to build the extension was both a customer requirement and an opportunity to integrate two emerging and powerful platforms. Thus, creating a seamless experience for both Pimcore and Lokalise users.\" \u00e2\u0080\u0093 Pravin Chaudhary, Developer",
+        "Hopefully your imagination is running wild with ideas. If this sounds like you, please get in touch. Let us know in the chat box in the bottom right of your screen or fill out the form at the link below. Our Partnerships team will then be in touch to discuss your idea, and how we can help you bring it to life.",
+        "Agnese is leading the Partnership team at Lokalise. Previously she has worked for several tech companies and even attempted to build one herself. She is definitely a foodie, theater lover, sports enthusiast and board games geek.",
+        "Agnese is leading the Partnership team at Lokalise. Previously she has worked for several tech companies and even attempted to build one herself. She is definitely a foodie, theater lover, sports enthusiast and board games geek."
+    ]
+}

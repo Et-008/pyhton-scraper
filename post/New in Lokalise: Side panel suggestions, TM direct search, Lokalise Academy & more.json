@@ -1,0 +1,29 @@
+{
+    "date": "Updated on September 16, 2022",
+    "read_time": "2 min read",
+    "author": {
+        "name": "Arun Elanthamil",
+        "url": "https://lang-q.com/author/arun-elanthamil/"
+    },
+    "title": "New in Lokalise: Side panel suggestions, TM direct search, Lokalise Academy & more",
+    "content": [
+        "This month, we\u00e2\u0080\u0099ve added a side panel to provide suggestions, made it easier to search the translation memory, added custom key naming patterns for Figma users, and key limit notifications. Plus, learn all about Lokalise Academy, and our upcoming webinar on Lokalise Messages for Intercom Inbox.",
+        "Read on to get the updates in full \u00f0\u009f\u0091\u0089",
+        "",
+        "You\u00e2\u0080\u0099ll now seesuggestionsfrom the translation memory, glossary, and MT in a dedicated side panel. This means less scrolling and more context when translating. Simply collapse the panel when not in use. Translation suggestions are available on ouressential and higher plans.",
+        "",
+        "Access thetranslation memorymore easily, by highlighting text that you are searching for within the editor, and opening up the TM search widget. You can also press the shortcut (Ctrl/Cmd+G). Available foressential plans and higher.",
+        "",
+        "You can use this translation memory file to not only share your TM entries in all languages, but now also for a specific language pair.TM managementfeatures are available onpro and enterprise plans.",
+        "",
+        "When your team reaches more than 85% of yourkey limit, team owners and billers will be notified in-app. If you go over your limit, you\u00e2\u0080\u0099ll get an email and another in-app notification.",
+        "",
+        "You can now create your own key naming patterns when pushing designs fromFigmato Lokalise. This will make it easier to implement design-stage workflows and follow your development naming conventions.",
+        "",
+        "We\u00e2\u0080\u0099ve launchedLokalise Academy, a free resource full of practical knowledge from localization experts.",
+        "Our first learning path, a Crash course in Localization, has already helped hundreds of learners. It is designed for those new to localization or anyone who wants to enhance their knowledge of localization workflows.",
+        "That\u00e2\u0080\u0099s it for February, see you next time! \u00f0\u009f\u0091\u008b",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball.",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball."
+    ]
+}

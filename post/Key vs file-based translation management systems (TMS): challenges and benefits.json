@@ -1,0 +1,42 @@
+{
+    "date": "Updated on September 23, 2024",
+    "read_time": "7 min read",
+    "author": {
+        "name": "Mohammad Ibrahim",
+        "url": "https://lang-q.com/author/mohammad-ibrahim/"
+    },
+    "title": "Key vs file-based translation management systems (TMS): challenges and benefits",
+    "content": [
+        "In this blog post, we will explore thebenefits and challenges of key-based vs file-basedtranslation management systems(TMS), and how to choose the right tool for your localization projects to achieve a successful continuous localization workflow.",
+        "With the rise of Agile methodologies andcontinuous deliverypractices in software development, the demand forcontinuous localizationand key-based translation management systems is on the rise.",
+        "But some localization tools (likeCAT tools)have failed to keep pace with this approach and are still built on a file-based system.",
+        "Continuous localization ensures that the content is always release-ready, while Agile localization may require waiting for the completion of a sprint before releasing the content.",
+        "Miguel Sepulveda, Global Localization Manager, King @ yolocalizo",
+        "As its name suggests, a file-based TMS stores translations in files. Typically, these files are in XLIFF or JSON formats, and they contain all of the content that needs to be translated.",
+        "Translators download these files, translate the content, and then upload them back to the TMS. This approach requires file extraction and import/export processes to manage translations, which can be time-consuming and prone to errors, particularly for localization projects with frequent updates.",
+        "",
+        "Read our review of the five besttranslation management systemsand make the right pick for your projects.",
+        "The content lifecycle in a file-based system can also be slow, inefficient, and lead to high costs. Here are some challenges that you might run into:",
+        "File-based TMSs are still widely used and can be suitable for some localization projects, especially those that involve large files or projects with fewer, less frequent updates. Here are some benefits of a file-based TMS:",
+        "A key-based TMS uses a unique identifier, called a key, to manage translations.",
+        "Instead of storing translations in a file, a key-based TMS stores translations as individual key-value pairs in a centralized database. This approach enables translators to work on small, discrete pieces of content rather than entire files, making the localization process more efficient and flexible.",
+        "With a key-based TMS, developers can easily integrate the localization process into their workflow by simply tagging the content with a key. This eliminates the need for manual file extraction and import/export processes, reducing the risk of errors and ensuring that the latest translations are always up-to-date.",
+        "",
+        "While key-based TMSs offer many benefits over file-based systems, there are still some challenges that come with this approach:",
+        "One of the key advantages of using a key-based TMS like Lokalise is its versatility. While it' is's a popular choice for product teams working with code repositories, it's also a great option for teams managing any type of content held in a CMS. Overall, working with a key-based TMS isfaster, more efficient, with lower effort, cost,andriskthan a file-based TMS. Let\u00e2\u0080\u0099s take a closer look:",
+        "Overall, a key-based TMS likeLokaliseprovides greater flexibility, control, and scalability than a file-based system, making it a popular choice for teams looking to streamline their localization processes and achieve continuous localization.",
+        "By managing translations by keys instead of files, teams can reuse project settings, reduce double work, and ensure that existing translations are not accidentally overwritten.",
+        "One of the key advantages of using a key-based TMS like Lokalise is its versatility. While it is a popular choice for development teams working with code repositories, it's also a great option for teams managing any type of content held in a CMS.",
+        "In conclusion, key-based TMSs offer significant advantages over file-based systems, enabling teams to streamline translation workflows, reduce costs, and improve translation quality.",
+        "Create a continuous localization workflow with Lokalise",
+        "When the TMS and CMS are decoupled, it requires manual effort to apply corrections directly to the translation memory, with the hope that the changes will be reflected in the article during the next sync. However, an integrated tech stack can pull the changes made to the translated article into Lokalise at the same time as other changes to the source content, thus automatically updating and keeping the translation memory aligned.",
+        "As more teams switch to cloud-based, collaborative tools like CMSs and Figma, the idea of once-and-done content authoring in offline file formats is becoming outdated. A modern tech stack requires a connected, collaborative TMS that supports continuous localization in a streamlined and repeatable way. Lokalise's key-based approach supports version control, ongoing updates, and collaboration, enabling each unique key to exist independently of a file or be associated with many files as a shared component.",
+        "File-based CAT tools and key-based tools like Lokalise have their pros and cons, and they are both fit for their original intended purpose. However, the nature of the job has been changing in a way that increases the relevance of key-based tools like Lokalise in your tech stack, regardless of whether you work on software content.",
+        "Meet Victoria, one of our Senior Customer Success Managers, who transitioned from the translation agency world to Customer Success 3 years ago. Following her Masters in Translation Studies in 2009, she freelanced before moving into eLearning, technical support and translation agency project management roles in her adoptive city of Edinburgh. \u00e2\u0080\u008d",
+        "Following the pandemic, Victoria started her first role in SaaS, where she blends her experience of working with translators, project managers, content creators and engineers to make our customers successful in their localization goals. She contributes as an SME to our product development cycle and attends LocLunches and conferences. \u00e2\u0080\u008d",
+        "Outside of work, Victoria is responsible for the social media of a local community gardening group and spends Wednesday evenings at yin yoga classes. She\u00e2\u0080\u0099s also a big foodie - so ask her for recommendations in Fife and the Lothians of Scotland!",
+        "Meet Victoria, one of our Senior Customer Success Managers, who transitioned from the translation agency world to Customer Success 3 years ago. Following her Masters in Translation Studies in 2009, she freelanced before moving into eLearning, technical support and translation agency project management roles in her adoptive city of Edinburgh. \u00e2\u0080\u008d",
+        "Following the pandemic, Victoria started her first role in SaaS, where she blends her experience of working with translators, project managers, content creators and engineers to make our customers successful in their localization goals. She contributes as an SME to our product development cycle and attends LocLunches and conferences. \u00e2\u0080\u008d",
+        "Outside of work, Victoria is responsible for the social media of a local community gardening group and spends Wednesday evenings at yin yoga classes. She\u00e2\u0080\u0099s also a big foodie - so ask her for recommendations in Fife and the Lothians of Scotland!"
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "date": "Updated on November 9, 2022",
+    "read_time": "4 min read",
+    "author": {
+        "name": "Mohammad Ibrahim",
+        "url": "https://lang-q.com/author/mohammad-ibrahim/"
+    },
+    "title": "Announcing the Lokalise integration with Wordpress",
+    "content": [
+        "As one of the most requested integrations ever, we're thrilled to announce that Lokalise can now be integrated with Wordpress. Wordpress is by far the most popular open-source CMS system that ownsnearly 60% of market share. Enabling this integration allows us to help more than 75 million websites to be localized with ease.",
+        "Our customers made it clear through many upvotes and comments thatWordPress localizationmatters to them. \u00a0This integration is a critical step for them to manage and localize their content across all of their digital properties, building on top of the already existingsoftware localizationflow that has been put into place. In fact, 60% of our surveyed customers admitted that they would employ Wordpress content translations through Lokalise at least a few times a week. This highlights not only how high the frequency of required translations is, but also how important it is to have a continuous workflow in place to manage these translations.",
+        "\u00e2\u0080\u009cWe have received numerous requests from our customers to support them not only with software localization butwebsite localizationas well. This caused us to look into possible new integrations to introduce. After surveying our database to validate the initiative, we quickly realized that we had even more customers who would benefit from a Wordpress integration.\u00e2\u0080\u009dsays Alex Pereverzevs, Head of Customer Success at Lokalise.With the newWordpress translation plugin, you'll be able to send language strings to Lokalise for translation, and send the new language data back to Wordpress to be stored there.Thereby giving Wordpress websites the continuous, simplified, and powerful process for seamlesstranslation and localizationyou're used to with Lokalise.",
+        "NB!Though the Lokalise integration for Wordpress does let you send new language data to your Wordpress site, in order toimplement multilingual functionality, you'll need theWordpress WPMLplugin. That's because Wordpress doesn't offer multilingual functionality by default. The WPML makes it possible to add new languages to your website structure, as well as let your website visitors change language preferences on the website.",
+        "For a project manager who wants to add a language to their Wordpress site, the first step is to install theWPML plugin\u00e2\u0080\u0093 a paid Wordpress plugin that makes multiple languages possible. The plugin lets you translate content right there in the Wordpress CMS.",
+        "The plugin is simple, and is limited to the most basic functions of translations:",
+        "While WPML provides the basics that make multilingual sites possible, Lokalise brings advanced translation workflows to the table. Let's get into it.",
+        "The addition of Lokalise to the WPML essentially adds Lokalise functionality to Wordpress. It lets project managers select Wordpress content that they want localized and send them to Lokalise for processing, and then it can be pulled back into Wordpress when it's ready.",
+        "Using Lokalise to manage localization processes leads to a faster launch, fewer errors, and less wasted time. Here are some of the features that make that possible:",
+        "For a full list of Lokalise features, make sure toexplore the features tab on the main page.",
+        "By integrating Wordpress and Lokalise, you're able to add robusttranslation managementfunctionality with the state-of-the-art TMS software to your website. While the benefits are immense, the process is simple.",
+        "Here's how it works:",
+        "For a detailed explanation of how the integration works and how to set it up, take a look at ourWordpress integration tutorial.",
+        "If you're using a Wordpress site that you want to make international, you're in luck \u00e2\u0080\u0093 the future of translation management is at your doorstep. All you need to do is step through.",
+        "Making do with archaic and incomplete systems is part of the past, when you can replace it with continuous, automated, streamlined localization that improves speed and quality of localization.",
+        "Sign up for a14-day free trialto get started or contact us if you have any questions.",
+        "Arthur is a full stack developer forming part of the product team at Lokalise. He found his passion for technology at the age of 7 when he fully reinstalled Windows 98 all by himself. When he is not programming, he also enjoys making music, photography, shooting videos, VFX, and gaming.",
+        "Arthur is a full stack developer forming part of the product team at Lokalise. He found his passion for technology at the age of 7 when he fully reinstalled Windows 98 all by himself. When he is not programming, he also enjoys making music, photography, shooting videos, VFX, and gaming."
+    ]
+}

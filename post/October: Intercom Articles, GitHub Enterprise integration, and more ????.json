@@ -1,0 +1,33 @@
+{
+    "date": "Updated on September 16, 2022",
+    "read_time": "3 min read",
+    "author": {
+        "name": "Mohammad Ibrahim",
+        "url": "https://lang-q.com/author/mohammad-ibrahim/"
+    },
+    "title": "October: Intercom Articles, GitHub Enterprise integration, and more ????",
+    "content": [
+        "Feels like summer (and winter for the Southern Hemisphere) flew by in a flash, right? Same here. Nevertheless, the new season brings new features and updates from Lokalise. Let\u00e2\u0080\u0099s take a deep dive into each one:",
+        "",
+        "Apart from software localization, modern, constantly evolving products don\u00e2\u0080\u0099t come without helpdesk articles. Recently, we have introduced the integration withIntercom ArticlesPro, helping teams involved in managing multilingual help docs to translate articles and collections much more seamlessly.",
+        "",
+        "Lokalise now integrates with the on-premises version of GitHub \u00e2\u0080\u0093GitHub Enterprise. The integration works in the same way as withGitHub Cloud, the only difference is that you need to define a Host URL for your organization. GitHub Enterprise is only available for Pro & Enterprise plan users.",
+        "",
+        "We are continuing to improve the experience with ourFigma plugin. It now fully supports our custom translation statuses functionality. Create statuses in the project and assign those to inserted and updated translations when you are pushing strings fromFigmato Lokalise. In addition, Lokalise is able to automatically detect formatted text (e.g. bold, italic, underlined, etc.) and display the corresponding tags in the editor.",
+        "",
+        "It is now possible to order translations from MT engines likeGoogle&DeepLprogrammatically using our orders/createAPI endpoint.",
+        "",
+        "There may be cases when you need to translate the text using a\u00a0 language other than the project source. This is especially relevant for industries where content can drastically differ between two markets or for translators that perform better using a different base language. Now when creating atask, you will be able to select the source language for it even if your project base language is different. Inline MT & TM suggestions will be adjusted for the assignees working on a particular task to mirror the selected language pair for the completion of the task.",
+        "",
+        "In the last 2 months, we have published over20 articlesabout everything from how to name and organize your translation keys, to tips to incorporate machine translation into localization workflow, to a step-by-step guide on how to build your own arcade machine, and more.",
+        "",
+        "Similar to the GitHub Enterprise integration, we will be soon introducing an integration with the enterprise version ofBitbucket.",
+        "",
+        "We will soon be releasing our integration with the central product inSalesforce, its cloud-based CRM. This particular integration will help you localizeSales Cloudfor your internal users (e.g. geographically distributed support teams),Communities Pagesfor business partners and customers, andKnowledge Base Articlesfor support & customer success teams.",
+        "",
+        "Even some of the most experienced Lokalise users sometimes need a little help. If you have questions about any updates, reach out to our customer support \u00e2\u0080\u0093 our team provides the highest-rated support according to business software review platformG2, and they are always there to help you out.",
+        "I hope you give these new features a try, and until the next time!",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball.",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball."
+    ]
+}

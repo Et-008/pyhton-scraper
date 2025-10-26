@@ -1,0 +1,19 @@
+{
+    "date": "Updated on October 4, 2024",
+    "read_time": "1 min read",
+    "author": {
+        "name": "Arun Elanthamil",
+        "url": "https://lang-q.com/author/arun-elanthamil/"
+    },
+    "title": "New in October: updated project navigation, glossary updates, new Ruby library, and more!",
+    "content": [
+        "This month, we released a new project navigation, made enhancements to the glossary and launched a new Ruby library. And that\u00e2\u0080\u0099s not all!",
+        "Read on to get the updates in full ????",
+        "Following customer research, we have improved theprojectnavigation experience. Enjoy a cleaner, more intuitive navigation that makes it easier to onboard new users and discover features.",
+        "You can now add forbidden terms to theglossary, and see if they are present in your project. This helps you maintain consistency and quality in your translations by finding outdated terminology, old product names, swear words, or anything else that's off-brand.",
+        "Save time by leveraging the new customizableRuby gemto easily exchange translation files between any project written in Ruby and Lokalise, writing as little as one single line of code.",
+        "If you are building an application using Lokalise APIv2 you can now useOAuth 2.0to manage and simplify authorization flows for your team and avoid shared credentials.",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball.",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball."
+    ]
+}

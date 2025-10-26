@@ -1,0 +1,32 @@
+{
+    "date": "Updated on March 11, 2023",
+    "read_time": "3 min read",
+    "author": {
+        "name": "Mohammad Ibrahim",
+        "url": "https://lang-q.com/author/mohammad-ibrahim/"
+    },
+    "title": "New in April: Azure Repos, ARB file format support, and much more  ????",
+    "content": [
+        "This past month we have improved existing integrations, updated a few features, introduced anAzure Reposintegration and launchedARB file formatsupport. We also developed new educational content so you can improve your localization process and optimize costs.",
+        "",
+        "With thenew Azure Repos for Lokalise integration,you can leverage seamless synchronization between Lokalise and a code repository to stop manually downloading and uploading files.",
+        "",
+        "Localizing yourFlutter applicationsjust got a whole lot easier.Lokalise now supports the ARB file format.",
+        "",
+        "There are 13 new European languages available inDeepL, meaning you can now get high-quality machine translations instantly in24 languages. All 24 languages are available for translation orders and will appear as in-editor machine translation suggestions.",
+        "",
+        "We've taken your feedback on board and improved theLokalise for Sketch pluginto support multiple text components within symbols and allow you to push selected hidden elements to Lokalise, so you can streamline both your design and localization workflows.",
+        "",
+        "ForWordPress integrationusers, we are happy to announce that you can now easily push and pullcustom postsfrom and into Lokalise. With this capability, you can translate your personalized content types and scale them using popular WordPress plugins such asWooCommerce,WPForms, and others.",
+        "",
+        "",
+        "Do you know whichlocalization practicesyou should keep and double down on, and which ones are safe to skip depending on your level of maturity? Watchthe recording of our webinarwhere Tomas Franc, our Solutions Architect, and Alex Terehov, our Senior Product Owner, covered the topic of theLocalization Maturity Model(LMM) in great detail.",
+        "",
+        "An order has come from the C-suite that you must find an additional 10%, 20%, or even 30%reduction in localization costs. Tricky situation. Learn how to be more strategic when it comes to resource allocation in ournew blog post.",
+        "",
+        "We\u00e2\u0080\u0099re growing at the speed of light. Know someone who might be a good fit for the Lokalise people, customer success, engineering, marketing, finance, or sales team? Head over to theCareers pageto check out the open job positions and spread the word.",
+        "That\u00e2\u0080\u0099s it for now! Follow us onLinkedIn,Twitter, andFacebookfor more frequent updates.",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball.",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball."
+    ]
+}

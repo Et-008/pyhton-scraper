@@ -1,0 +1,28 @@
+{
+    "date": "Updated on May 8, 2025",
+    "read_time": "2 min read",
+    "author": {
+        "name": "Mohammad Ibrahim",
+        "url": "https://lang-q.com/author/mohammad-ibrahim/"
+    },
+    "title": "What\u00e2\u0080\u0099s new in February: Make your Figma designers punch the air with happiness (and keep ALL keys linked), and make merging branches seamless for all project sizes",
+    "content": [
+        "Great news for ourFigma community!",
+        "You can copy and paste Frames or Artboards without having to manually link keys.",
+        "This means you can iterate quickly, ensure consistency, and save valuable time.",
+        "All translation keys will be linked when duplicating design elements. This means:",
+        "This update eliminates the tedious process of manually re-linking translation keys after duplication, directly improving:",
+        "This enhancement is being rolled out platform-wide this week. There's nothing you need to do to activate it\u00e2\u0080\u0094the functionality will automatically be available in your Figma workspace.",
+        "Simply duplicate your designs as you normally would, and you'll notice that translation keys remain connected without any additional steps.",
+        "As with any update, we're eager to hear about your experience. Have questions about how this works with your specific workflow? Notice any unexpected behavior? Let us know through our feedback channels.",
+        "Happy design localization!",
+        "We've implemented a data compression solution that means you can now merge branches for larger projects (such as those with 10,000+ translation keys across dozens of languages), without any problems.",
+        "This fix ensures that branch operations run smoothly regardless of project size, eliminating any roadblocks. Our engineering team will continue optimizing this process in upcoming releases to further enhance performance for projects of all sizes.",
+        "Meet Rachel, our Content Manager and Lead Copywriter, who pivoted from advertising to SaaS and has never looked back.",
+        "Born and raised in the UK, Rachel has lived in London, Paris, Buenos Aires, and now Brussels. Through city-hopping, traveling, and her studies in French and Journalism, she\u00e2\u0080\u0099s picked up French and Spanish, and is now inventing her own language with help from her three-year-old daughter: Franglospanish!",
+        "Outside work, Rachel enjoys making (and eating) fresh pasta, drawing, and spending as much time as possible outside, cycling, hiking, or running.",
+        "Meet Rachel, our Content Manager and Lead Copywriter, who pivoted from advertising to SaaS and has never looked back.",
+        "Born and raised in the UK, Rachel has lived in London, Paris, Buenos Aires, and now Brussels. Through city-hopping, traveling, and her studies in French and Journalism, she\u00e2\u0080\u0099s picked up French and Spanish, and is now inventing her own language with help from her three-year-old daughter: Franglospanish!",
+        "Outside work, Rachel enjoys making (and eating) fresh pasta, drawing, and spending as much time as possible outside, cycling, hiking, or running."
+    ]
+}

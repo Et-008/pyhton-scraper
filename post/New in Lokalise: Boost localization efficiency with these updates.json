@@ -1,0 +1,30 @@
+{
+    "date": "Updated on September 7, 2023",
+    "read_time": "2 min read",
+    "author": {
+        "name": "Arun Elanthamil",
+        "url": "https://lang-q.com/author/arun-elanthamil/"
+    },
+    "title": "New in Lokalise: Boost localization efficiency with these updates",
+    "content": [
+        "Hi there,",
+        "We hope you had a fantastic summer. As we all get back into the swing of things, we're thrilled to share some fresh updates to make your localization process even more efficient and seamless that we've been cooking up over the warmer months.",
+        "",
+        "Deliver great customer experience, cut response times and serve customers worldwide in their native languages, instantly, regardless of what agents are available.\u00a0Enjoy new capabilities like glossary, analytics, exclusion rules, and more to deliver great customer service to every customer!",
+        "Try Lokalise Messages for Zendesk Chat",
+        "",
+        "View and manage all of your files in one place, open one or multiple files at once, and perform bulk actions. This is a win for anyone working on document-type projects such as PPTX, HTML, IDML and DOCX, as it brings better visibility and increases efficiency.",
+        "Learn more",
+        "",
+        "We've completely rewritten our Ruby SDK to make it even more user friendly. Now, you can fetch, update, and delete resources via the API using more convenient methods.",
+        "Discover the NEW Ruby SDK",
+        "For content and marketing teams that need to roll out translated campaigns ASAP, the Lokalise Contentful integration has you covered. Sync Lokalise with Contentful to seamlessly push and pull your content, and publish global campaigns as soon as they\u00e2\u0080\u0099re ready.",
+        "Explore the Contentful integration",
+        "Did you know that you can create custom translation statuses in Lokalise to better organize your translations? Simply go to the 'More' tab in your project settings and choose 'Translation statuses.' Click on '+Add' and name your status, then select a color, and hit 'Create status.' Voil\u00c3\u00a0\u00e2\u0080\u0094you can now use your status to organize your translations.",
+        "Learn more about custom statuses",
+        "",
+        "That\u00e2\u0080\u0099s it for this month, see you next time!\u00f0\u009f\u0091\u008b",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball.",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball."
+    ]
+}

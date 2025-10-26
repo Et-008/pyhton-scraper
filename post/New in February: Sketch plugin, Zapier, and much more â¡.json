@@ -1,0 +1,41 @@
+{
+    "date": "Updated on March 11, 2023",
+    "read_time": "4 min read",
+    "author": {
+        "name": "Arun Elanthamil",
+        "url": "https://lang-q.com/author/arun-elanthamil/"
+    },
+    "title": "New in February: Sketch plugin, Zapier, and much more \u00e2\u009a\u00a1",
+    "content": [
+        "January and February passed in the blink of an eye, don\u00e2\u0080\u0099t you think? At Lokalise, we are starting this year with new integrations, product updates, and educational content that will help you further improve and accelerate your localization processes.",
+        "Scroll through to check out what we\u00e2\u0080\u0099ve been up to this month \u00e2\u00ac\u0087\u00ef\u00b8\u008f",
+        "",
+        "Improving on our existing integration withSketch, we have just released ourSketchplugin. Like with our Figma plugin experience, designers who prefer Sketch can now preview the design in all languages without leaving their favorite tool, while managers and copywriters no longer need to perform any manual downloads or uploads. Don\u00e2\u0080\u0099t worry, you can still upload.sketch filesdirectly if you prefer.",
+        "",
+        "Now you can easily connect Lokalise to thousands of apps viaZapier. Set up Zaps to automate tasks or create custom alerts between Lokalise and other tools, such ascloud storage, task management, communication platforms, etc.",
+        "",
+        "We have updated the way ourcontent integrationswork while improving the UX. Now you can refresh the content list from your third-party system (WordPress, Contentful, Salesforce CRM & Articles, Intercom Articles, Zendesk Guide, etc.) and immediately see new additions or updated items. You can also search by item name/ID and use the filter component to find the items you need to import. All columns can be easily sorted for your convenience as well.",
+        "",
+        "We are continuing to improve ourContentful integration. Now you can use thecharacter limit featureto prevent translation issues. We have also added support for asset fields (e.g., title, description, etc.) and string arrays as well.",
+        "",
+        "We have made a few updates in ourEditor:",
+        "",
+        "We have made a few updates to theTranslation memory(TM) andGlossary.",
+        "Users can nowsee additional metadata on inline suggestions, such as the date the entry was added to the TM and which user made the entry. You can alsofilter the TM results by your entriesthat have been added to the Translation memory.",
+        "As for the Glossary,Lokalise now preserves metadata(e.g., translatable, case sensitive) in the CSV imports/exports. The only thing you need to specify are boolean values (yes/no) in the columns of the CSV file.",
+        "",
+        "If you\u00e2\u0080\u0099re usingWebhooks in Lokalise, it's important to know that we now return the task type in theproject.task.createdandproject.task.closedpayloads. The task type can be eithertranslationorreview.",
+        "And last but not least, it\u00e2\u0080\u0099s now possible tozoom in and out on large screenshotslinked to keys. This can be especially useful when working with full-page screenshots.",
+        "",
+        "We just launched the Lokalise Partners program!",
+        "We will always be happy to expand the list of digital and development agencies, language service providers, professional service providers, universities, and potential integration partners around the world to help end customers automate their localization workflows. Head over to ourLokalise Partners pageto check out what\u00e2\u0080\u0099s in it for you and to drop us a line.",
+        "Depending on your product, your new market, and the complexity of the required localization, each localization process may look different. However, there are several stakeholders that should make up every localization team. With exclusive insights and real-life examples from 10+ companies, such as ActiveCampaign and Onfido,this ebookwill show you how to assemble the best possible localization team. Please check ourblogfor other useful pieces of information as well.",
+        "",
+        "Unlimited vacation policies can be a two-edged sword. Read thisarticle by Jessica Silva, our Head of People, to discover what makes our policy unique and how we use it to promote a healthy work-life balance.",
+        "We\u00e2\u0080\u0099re actively hiring people for product, customer success, sales, marketing, and engineering roles. Head over to ourCareers pageand help us out by spreading the word. ????",
+        "-",
+        "That\u00e2\u0080\u0099s it for now. See you next month!",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball.",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball."
+    ]
+}

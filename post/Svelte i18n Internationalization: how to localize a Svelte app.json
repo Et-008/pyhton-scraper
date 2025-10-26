@@ -1,0 +1,40 @@
+{
+    "date": "Updated on November 4, 2024",
+    "read_time": "9 min read",
+    "author": {
+        "name": "Mohammad Ibrahim",
+        "url": "https://lang-q.com/author/mohammad-ibrahim/"
+    },
+    "title": "Svelte i18n Internationalization: how to localize a Svelte app",
+    "content": [
+        "Internationalizing a Svelte app (aka Svelte i18n) is key to reaching a global audience. This guide walks you through making your app multilingual using the Paraglide library, setting up efficient language management, and streamlining translations.",
+        "The source code for this articlecan be found on GitHub.",
+        "Before jumping into Svelte i18n, make sure you have the following set up:",
+        "To get started with Svelte i18n, let\u00e2\u0080\u0099s set up a new Svelte project using SvelteKit. This setup will create a streamlined environment for building a fully localized app.",
+        "When prompted, confirm the installation of thesvpackage by selecting \"yes.\"",
+        "With your new SvelteKit project set up, you\u00e2\u0080\u0099ll find amessagesdirectory in the project structure. This folder contains your JSON translation files\u00e2\u0080\u0094one for each language you've configured during setup. Paraglide uses this structure to manage translations, where each file represents a set of key-value pairs that map text identifiers to their localized versions in different languages.",
+        "Each translation file follows a consistent format, making it easy to scale as you add more languages. Inside each file, translation strings are stored with unique keys and their respective localized messages.",
+        "The JSON files in themessagesdirectory, such asen.json,fr.json, andar.json, serve as the core of your app's multilingual capabilities. Here's a closer look at how to define and organize your translations:",
+        "Below is an example of how your translation files might look for three languages: English, French, and Arabic. Let\u00e2\u0080\u0099s break down each file.",
+        "en.json",
+        "fr.json",
+        "ar.json",
+        "Each file includes:",
+        "When localizing an application, the toughest and most time-consuming task isn\u00e2\u0080\u0099t building the app itself\u00e2\u0080\u0094it\u00e2\u0080\u0099s managing and translating the content across multiple languages.Lokalisestreamlines this process, making Svelte i18n setups smoother and faster by offering an efficient way to handle translations. With Lokalise, you can easily manage, update, and download translations directly into your project, minimizing the manual overhead of localization.",
+        "To get started with Lokalise for Svelte i18n, follow these steps:",
+        "Now that we\u00e2\u0080\u0099ve set up our translation files, it\u00e2\u0080\u0099s time to use them in your SvelteKit app with Paraglide. This section will guide you through integrating translations into your Svelte components, so they display the correct text based on the selected language.",
+        "Let\u00e2\u0080\u0099s start by opening the main page component,+page.svelte, in yoursrc/routesdirectory. Then, add the following code to set up and render translations.",
+        "To create a seamless language-switching experience, let\u00e2\u0080\u0099s add a language switcher to the app. By embedding it in the+layout.sveltefile, we ensure it\u00e2\u0080\u0099s available on all pages, so users can change languages from anywhere in the app.",
+        "Here\u00e2\u0080\u0099s the code to add a language switcher in+layout.svelte:",
+        "The code begins by importing necessary modules. We importi18nfor handling routes,ParaglideJSfor wrapping and managing translation contexts, and essential utilities likeavailableLanguageTags(a list of supported languages) andlanguageTag(which indicates the current language). We also importpagefrom SvelteKit's stores to retrieve information about the current URL, andgotofrom SvelteKit\u00e2\u0080\u0099s navigation API to programmatically navigate between pages.",
+        "ThelanguageNamesobject maps language codes to their human-readable names. This mapping allows us to display full language names like \u00e2\u0080\u009cEnglish\u00e2\u0080\u009d and \u00e2\u0080\u009cFrench\u00e2\u0080\u009d instead of just codes like \u00e2\u0080\u009cen\u00e2\u0080\u009d and \u00e2\u0080\u009cfr\u00e2\u0080\u009d in the UI.",
+        "TheswitchToLanguagefunction is the core of our language switcher\u00e2\u0080\u0099s functionality. This function does three things:",
+        "To ensure translations are available throughout the app, all child components are wrapped in<ParaglideJS {i18n}>. This tag passes down the translation context, enabling language updates to propagate through all rendered content when the language is changed.",
+        "The<nav>element contains the language switcher itself. Using an<ul>list structure, each supported language is displayed as a list item:",
+        "With this setup, users can switch languages from any page in your app, and Paraglide automatically updates translations based on the selected locale. The current language is displayed without a link, while other languages are presented as clickable options. This creates a seamless and intuitive language-switching experience for your Svelte i18n-enabled app.",
+        "ImplementingSvelte i18nin your SvelteKit app is straightforward with Paraglide and Lokalise. By setting up Paraglide for translation management and integrating Lokalise for streamlined translation updates, you\u00e2\u0080\u0099ve created a scalable and efficient localization workflow.",
+        "With organized translation files, automated updates through Lokalise, and a dynamic language switcher, your app is ready to serve a global audience. This setup makes it easy to add new languages and manage translations as your app grows, ensuring a seamless experience for users worldwide.",
+        "Ilya is a lead of content/documentation/onboarding at Lokalise, an IT tutor and author,web developer, and ex-Microsoft/Cisco specialist. His primary programming languages are Ruby, JavaScript, Python, and Elixir. He enjoys coding, teaching people and learning new things. In his free time he writes educational posts,participates in OpenSource projects, goes in for sports and plays music.",
+        "Ilya is a lead of content/documentation/onboarding at Lokalise, an IT tutor and author,web developer, and ex-Microsoft/Cisco specialist. His primary programming languages are Ruby, JavaScript, Python, and Elixir. He enjoys coding, teaching people and learning new things. In his free time he writes educational posts,participates in OpenSource projects, goes in for sports and plays music."
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "date": "Updated on December 11, 2024",
+    "read_time": "3 min read",
+    "author": {
+        "name": "Arun Elanthamil",
+        "url": "https://lang-q.com/author/arun-elanthamil/"
+    },
+    "title": "What\u00e2\u0080\u0099s new in December? Permission management reinvented, including bulk actions for everyone!",
+    "content": [
+        "The power is in your hands this month, literally. Hmmm, or maybe fingertips is more accurate.",
+        "Anyhoo, let\u00e2\u0080\u0099s get to the meat of the matter (note to self: don\u00e2\u0080\u0099t write this at lunchtime).\u00f0\u009f\u00a5\u00a9",
+        "This month, we released updates to Lokalise permissions. Sounds like such a small change but it\u00e2\u0080\u0099s a huge deal. Those nodding along will know what I mean.",
+        "For those who don\u00e2\u0080\u0099t let\u00e2\u0080\u0099s go over what this change could mean for you.",
+        "Managing permissions in localization should be a simple piece of the puzzle. However, existing permissions inside Lokalise were causing disruptions.",
+        "So, we set out to solve these problems. The result?",
+        "Improved permission management gives you more control to streamline workflows, safeguard critical actions, and keep projects running smoothly.",
+        "Here\u00e2\u0080\u0099s everything you need to know about what\u00e2\u0080\u0099s changed and why it matters.",
+        "First, let\u00e2\u0080\u0099s give it up for theContributors page, which got a complete overhaul. You\u00e2\u0080\u0099ll still add contributors to your project as usual (and team owners are still part of every team project), but now it\u00e2\u0080\u0099s a lot easier to understand roles and fine-tune permissions.",
+        "Now you can choose from roles like Content Manager, Localization Manager, and Developer, or create a custom role. Each role gets a predefined set of permissions, like upload files, manage keys, merge branches, and delete glossary terms, which you can customize based on your preferences.",
+        "It\u00e2\u0080\u0099s now possible to specify who gets to view or edit each language within your projects. This means better organization, fewer unwanted changes, and teams that work together without stepping on each other's toes. Hoorah!",
+        "Introducingbulk actionsfor everyone! Not just admins. Don\u00e2\u0080\u0099t forget to specify which bulk actions users can and cannot perform, from translating all keys in multiple languages to adding tags to multiple keys in one go. Your localization operations are about to get even faster.",
+        "Yes \u00e2\u0080\u0094 but with just the right options for each user, tailored to each user\u00e2\u0080\u0099s permissions, keeping workflows smooth and secure.",
+        "Accidents happen \u00e2\u0080\u0093 we\u00e2\u0080\u0099re all human after all. So we made it easier for you to minimize mistakes by giving you the power to restrict who can manage high-impact actions, likemerging branches of a project, contributing to the main branch, or adjustingglossary terms. Protect your brand, terminology, and branches with granular permissions, and have one less thing to worry about.",
+        "That\u00e2\u0080\u0099s up to you, but make sure you limit who can merge or edit the main branch to one or two people, to avoid unfavorable surprises.",
+        "Adding users to multiple projects and tailoring permissions to their roles is more straightforward and less repetitive \u00e2\u0080\u0093 with just one click you can add contributors to multiple projects. If you\u00e2\u0080\u0099re importing teams from other projects, you can now exclude certain users \u00e2\u0080\u0093 making compliance with privacy and security standards a priority.",
+        "\u00e2\u0080\u00a2 If you add someone individually to a project, only their individual permissions apply, not their user group permissions.",
+        "\u00e2\u0080\u00a2 Importing users from another project?You can now exclude anyone who doesn\u00e2\u0080\u0099t need access\u00e2\u0080\u0094because privacy matters.",
+        "Last, but not least, last activity insights let you easily spot inactive users and keep your team lean.",
+        "With these updates, you\u00e2\u0080\u0099ll have greater flexibility when it comes to managing teams and putting languages, projects, and permissions, in the right hands.",
+        "What\u00e2\u0080\u0099s more, you\u00e2\u0080\u0099re setting your team up for success from the very start.",
+        "Ready to get started?Check out our comprehensive guideand discover how these changes can make a difference in your workflows. And as always, we\u00e2\u0080\u0099re here to help if you have any questions or feedback.",
+        "And that\u00e2\u0080\u0099s a \u00f0\u009f\u008c\u00af\u00e2\u0080\u00a6 Off to grab some lunch now.",
+        "Meet Rachel, our Content Manager and Lead Copywriter, who pivoted from advertising to SaaS and has never looked back.",
+        "Born and raised in the UK, Rachel has lived in London, Paris, Buenos Aires, and now Brussels. Through city-hopping, traveling, and her studies in French and Journalism, she\u00e2\u0080\u0099s picked up French and Spanish, and is now inventing her own language with help from her three-year-old daughter: Franglospanish!",
+        "Outside work, Rachel enjoys making (and eating) fresh pasta, drawing, and spending as much time as possible outside, cycling, hiking, or running.",
+        "Meet Rachel, our Content Manager and Lead Copywriter, who pivoted from advertising to SaaS and has never looked back.",
+        "Born and raised in the UK, Rachel has lived in London, Paris, Buenos Aires, and now Brussels. Through city-hopping, traveling, and her studies in French and Journalism, she\u00e2\u0080\u0099s picked up French and Spanish, and is now inventing her own language with help from her three-year-old daughter: Franglospanish!",
+        "Outside work, Rachel enjoys making (and eating) fresh pasta, drawing, and spending as much time as possible outside, cycling, hiking, or running."
+    ]
+}

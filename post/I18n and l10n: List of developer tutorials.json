@@ -1,0 +1,19 @@
+{
+    "date": "Updated on July 16, 2024",
+    "read_time": "8 min read",
+    "author": {
+        "name": "Arun Elanthamil",
+        "url": "https://lang-q.com/author/arun-elanthamil/"
+    },
+    "title": "I18n and l10n: List of developer tutorials",
+    "content": [
+        "Getting started withi18n (internationalization) and l10n (localization)can be quite complex, especially if you have never implemented these concepts before. Many developers find themselves asking: how do I add internationalization support to my application?",
+        "The short answer is: it depends. Nowadays, there are lots of programming languages and frameworks with their own specifics and caveats. Therefore, thei18nsolution to employ will largely depend on the technology and platform you choose, including considerations fortranslation and localization.",
+        "Choosing the right i18n approach can greatly influence the efficiency of the overalllocalization process, allowing for smoother updates and ensuring that your application remains user-friendly across different languages and regions.",
+        "Understandingsoftware internationalizationis crucial, as it helps developers create applications that resonate with users from different cultures and languages. To make things simpler for you, we have created this article listing useful internationalization tutorials for developers.",
+        "Just find your specific technology, open the corresponding post, and learn how to get things done! We will constantly update this post as new articles arrive on our blog.",
+        "By effectively utilizing Ionic translation,React native localization, and Xamarin.Forms, developers can create localized applications that enhance user engagement and accessibility across diverse markets.",
+        "Ilya is a lead of content/documentation/onboarding at Lokalise, an IT tutor and author,web developer, and ex-Microsoft/Cisco specialist. His primary programming languages are Ruby, JavaScript, Python, and Elixir. He enjoys coding, teaching people and learning new things. In his free time he writes educational posts,participates in OpenSource projects, goes in for sports and plays music.",
+        "Ilya is a lead of content/documentation/onboarding at Lokalise, an IT tutor and author,web developer, and ex-Microsoft/Cisco specialist. His primary programming languages are Ruby, JavaScript, Python, and Elixir. He enjoys coding, teaching people and learning new things. In his free time he writes educational posts,participates in OpenSource projects, goes in for sports and plays music."
+    ]
+}

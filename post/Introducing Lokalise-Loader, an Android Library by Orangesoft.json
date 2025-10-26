@@ -1,0 +1,27 @@
+{
+    "date": "Updated on September 16, 2022",
+    "read_time": "3 min read",
+    "author": {
+        "name": "Arun Elanthamil",
+        "url": "https://lang-q.com/author/arun-elanthamil/"
+    },
+    "title": "Introducing Lokalise-Loader, an Android Library by Orangesoft",
+    "content": [
+        "As you probably know, Lokalise provides anAndroid SDKfeaturing over-the-air localization for mobile apps. While working on localizing theStream Vision 2mobile app, Orangesoft, one of our customers,has recently introduced Lokalise-Loader, a Kotlin library providing an easy way of pulling Android string resources from Lokalise. In this article, we'll provide an overview of this solution.",
+        "You might also be interested in learninghow to translate Android apps with Lokaliseandhow to perform Kotlin internationalization.",
+        "",
+        "The Android SDK enables you to generate archives with up-to-date translation data, use them when building the app, and then serve it to the end users. All in all, this process is quick and simple. However, there's one caveat: you have to repeat this on a regular basis, and if you are adding new translation strings often, it might become a chore.",
+        "Another requirement for the Stream Vision 2 app was the ability to use it to the full extent in offline mode. By default, every time a user opens a mobile app, Android will try to load the app's resources based on the system language set on the user\u00e2\u0080\u0099s device. But in this exact case, the app has to be localized by default to support offline usage. Unfortunately, there were no existing solutions available on the net; therefore, Orangesoft decided to create their own custom library, allowing users to update resources with a single click. So, they came up with theLokalise-Loaderlibrary which provides an easy way of pulling Android translations from Lokalise.",
+        "The overall idea is quite simple: Lokalise-Loader sends an API request, creates XML translation files, and places them in the project's folder. Here's a step-by-step process:",
+        "That's it! You can find the library's source code and documentation onGitHub.",
+        "First of all, add the Maven repository to your Gradle file:",
+        "Next, add the library definition to the dependencies:",
+        "The Lokalise-Loader library provides a Gradle task to load translations during builds. In order to use this task, you'll need to register it in the following way:",
+        "Alternatively, you can call thecreatemethod directly onLokaliseLoader, like this:",
+        "On top of that, it's possible to specify a list of keys to download from Lokalise. This allows you to manage specifictranslation keysmore efficiently, especially for modular projects. This might come in handy if you would like to upload certain translations to a non-main module and prevent those resources from being duplicated in the main module. To achieve this, use the following approach:",
+        "In Stream Vision 2, the Gradle task is used in CI/CD before the release. It automatically updates the strings to the current version. This way, users without Internet access will have the newest translations while using the application. So, as you can see, Lokalise-Loader is a neat and handy library that can make your life as a developer even simpler.",
+        "That's it for today, folks! Thank you for staying with me, and until next time.",
+        "Ilya is a lead of content/documentation/onboarding at Lokalise, an IT tutor and author,web developer, and ex-Microsoft/Cisco specialist. His primary programming languages are Ruby, JavaScript, Python, and Elixir. He enjoys coding, teaching people and learning new things. In his free time he writes educational posts,participates in OpenSource projects, goes in for sports and plays music.",
+        "Ilya is a lead of content/documentation/onboarding at Lokalise, an IT tutor and author,web developer, and ex-Microsoft/Cisco specialist. His primary programming languages are Ruby, JavaScript, Python, and Elixir. He enjoys coding, teaching people and learning new things. In his free time he writes educational posts,participates in OpenSource projects, goes in for sports and plays music."
+    ]
+}

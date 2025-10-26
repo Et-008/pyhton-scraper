@@ -1,0 +1,31 @@
+{
+    "date": "Updated on March 31, 2025",
+    "read_time": "2 min read",
+    "author": {
+        "name": "Arun Elanthamil",
+        "url": "https://lang-q.com/author/arun-elanthamil/"
+    },
+    "title": "What\u00e2\u0080\u0099s new in March: Insanely fast API downloads and workflows on demand for localization at full speed",
+    "content": [
+        "We\u00e2\u0080\u0099ve been dusting off the cobwebs this month, and getting the back end back on track with API improvements that will surely make us the record holder of fastest file downloads\u00e2\u0080\u0094blink and you\u00e2\u0080\u0099ll miss \u00e2\u0080\u0098em.",
+        "",
+        "Slow APIs are about as welcome as a translation typo. So we've spent time improving our API response time, file retrieval and downloads, overall performance, and scalability.",
+        "For our power users with large projects (10K+ key-language pairs), slow downloads are now a thing of the past.\u00a0With our new Async Export feature, you can download Lokalise projects of any size, with any number of languages, quickly and efficiently using an asynchronous flow.Check out the documentationor watch how quickly you can download translation files below.",
+        "",
+        "We're releasing 3 improvements for API (async export, download, and performance). The changes affect three key API endpoints:",
+        "-Async download:Customers with large projects (10K+ key-language pairs) must migrate from the Sync endpoint to the new Async endpoint.",
+        "-GET KeysandGET Translation: Customers must switch from page-based pagination to cursor-based pagination for better performance.",
+        "To keep up with all API updates, check outour API changelog",
+        "Introducing manual workflow runs so you can skip waiting for scheduled workflows. Instead, run live workflows on demand, validate changes, troubleshoot faster, and respond quickly to business needs.",
+        "A quick overview of what happens when you run workflows on demand:",
+        "Ready to level up? Check out ourworkflow documentationto start exploring manual runs.",
+        "Questions? Our support team is always ready to help you navigate these updates.Chat with us here",
+        "No time to waste\u00e2\u0080\u00a6Happy localizing!",
+        "Meet Rachel, our Content Manager and Lead Copywriter, who pivoted from advertising to SaaS and has never looked back.",
+        "Born and raised in the UK, Rachel has lived in London, Paris, Buenos Aires, and now Brussels. Through city-hopping, traveling, and her studies in French and Journalism, she\u00e2\u0080\u0099s picked up French and Spanish, and is now inventing her own language with help from her three-year-old daughter: Franglospanish!",
+        "Outside work, Rachel enjoys making (and eating) fresh pasta, drawing, and spending as much time as possible outside, cycling, hiking, or running.",
+        "Meet Rachel, our Content Manager and Lead Copywriter, who pivoted from advertising to SaaS and has never looked back.",
+        "Born and raised in the UK, Rachel has lived in London, Paris, Buenos Aires, and now Brussels. Through city-hopping, traveling, and her studies in French and Journalism, she\u00e2\u0080\u0099s picked up French and Spanish, and is now inventing her own language with help from her three-year-old daughter: Franglospanish!",
+        "Outside work, Rachel enjoys making (and eating) fresh pasta, drawing, and spending as much time as possible outside, cycling, hiking, or running."
+    ]
+}

@@ -1,0 +1,34 @@
+{
+    "date": "Updated on July 17, 2023",
+    "read_time": "3 min read",
+    "author": {
+        "name": "Arun Elanthamil",
+        "url": "https://lang-q.com/author/arun-elanthamil/"
+    },
+    "title": "What's new in July",
+    "content": [
+        "If you\u00e2\u0080\u0099re in the Northern hemisphere, here are some exciting updates to catch up on during your vacation. If you\u00e2\u0080\u0099re in the Southern hemisphere, our new features will hopefully bring you some comfort and warmth during the colder months! Check them out below, starting with something that you\u00e2\u0080\u0099ve been asking for from Lokalise AI.",
+        "",
+        "With just one click, you can now translate all your content with context in one go! AI Translations lets you add context to deliver thousands of translations that are on-brand and relevant to your audience and industry. Not only will you be able to move faster with translation projects, you\u00e2\u0080\u0099ll also get heaps of time back to focus on other tasks.",
+        "See how it works",
+        "",
+        "Our Contentful app now supports non-master environments, composed pages and all RichText capabilities. This means you can scale multilingual content for a wider range of formats without the need to manually send files back and forth, sift through messy email threads, or copy and paste translations. Simply sync Contentful with Lokalise to automatically pull content when it needs to be translated, and push it back to Contentful when it\u00e2\u0080\u0099s ready to publish.",
+        "Connect Contentful to Lokalise",
+        "",
+        "Now you can localize whole documents (e.g., emails, articles, user guides, legal documents) and preview them in context, ensuring more accuracy and easier collaboration. To preview content, go to the editor section of an HTML project, and click \u00e2\u0080\u009cpreview content\u00e2\u0080\u009d then toggle between translations to see what each language looks like in context.",
+        "Go to My Projects",
+        "",
+        "Our new Ditto app lets you easily share content between Ditto and Lokalise. Ditto is a tool that helps product teams break down and manage product text at each stage of the product development process. By syncing your product text with Lokalise, you can translate, review, and manage product text translation more efficiently.",
+        "Connect Ditto",
+        "",
+        "Quickly populate design with your target languages to check that there\u00e2\u0080\u0099s enough space for phrases in different languages. Let translators understand context, like where and how translations are displayed, leading to more accurate translations. Figma is available from the Pro plan onwards.",
+        "Try out the Figma plugin",
+        "",
+        "Keep translations consistent for every project and save time translating the same terms over and over again using the \u00e2\u0080\u0098extract terms\u00e2\u0080\u0099 feature. It lets you automatically extract terms that are repeated frequently in projects, and add them to your glossary. It\u00e2\u0080\u0099s simple but makes a huge difference.",
+        "Discover more",
+        "",
+        "That\u00e2\u0080\u0099s it for this month, see you next time!\u00f0\u009f\u0091\u008b",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball.",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball."
+    ]
+}

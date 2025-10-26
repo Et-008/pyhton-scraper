@@ -1,0 +1,30 @@
+{
+    "date": "Updated on September 16, 2022",
+    "read_time": "2 min read",
+    "author": {
+        "name": "Mohammad Ibrahim",
+        "url": "https://lang-q.com/author/mohammad-ibrahim/"
+    },
+    "title": "New in May: automatic import & export, TM search, Lokalise Messages for Zendesk Support, filter updates, and more.",
+    "content": [
+        "This month, we\u00e2\u0080\u0099ve launched automatic import and export, moved TM search to the side panel, and released new features for Lokalise Messages for Zendesk Support. These enhancements aim to streamline workflows and potentially reducetranslation costs. Plus, you can now filter by key descriptions, project admins can add new users, and more.",
+        "Read on to get the updates in full \u00f0\u009f\u0091\u0089",
+        "",
+        "Eliminate manual content imports and exports, and make sure your localized and original content is always in sync. Schedule an automatic daily or weekly content exchange in any content app, like Contentful, Storyblok, WordPress, and many others. Learn morehere.",
+        "",
+        "You can now search your translation memory from the side panel, alongside translation suggestions, to speed up your translation process. Don\u00e2\u0080\u0099t see the side panel? Go to Profile Settings > View options > Side panel.If you are on the Essential plan, TM search is now also available to you.",
+        "",
+        "Finding keys just got easier. With this new filter, you can quickly discover the keys you need based on the key description text.",
+        "",
+        "Project admins can quickly grow their localization teams by adding new users, even if the team has reached the seat limit. New users will be given a free 7-day trial, before being converted to a paid seat.",
+        "",
+        "Ourreal-time machine translation toolhelps you provide multilingual customer support in more than 100 languages. We introduced the Pro Dashboard with a new glossary feature to ensure that any company or industry terminology is accurately translated. Additionally, you can specify what languages to translate by agent or team to avoid unnecessary translation costs.",
+        "",
+        "With the new WalkMe BBCode app, you can easily upload JSON files from WalkMe to Lokalise. BBCode will be automatically detected so translators can work faster and without breaking the formatting.Learn more here.",
+        "",
+        "Set up Lokalise OAuth 2 in just a few minutes by leveraging the new Ruby on Rails framework. Read more onGitHuband inOAuth 2 documentation.",
+        "That\u00e2\u0080\u0099s it for this month, see you next time! \u00f0\u009f\u0091\u008b",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball.",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball."
+    ]
+}

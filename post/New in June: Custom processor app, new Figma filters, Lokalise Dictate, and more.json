@@ -1,0 +1,23 @@
+{
+    "date": "Updated on September 16, 2022",
+    "read_time": "2 min read",
+    "author": {
+        "name": "Mohammad Ibrahim",
+        "url": "https://lang-q.com/author/mohammad-ibrahim/"
+    },
+    "title": "New in June: Custom processor app, new Figma filters, Lokalise Dictate, and more",
+    "content": [
+        "This month, we\u00e2\u0080\u0099re delivering new apps and features to make your life easier, including the custom processor app and new filters in Figma. We\u00e2\u0080\u0099ve also introduced a new keyboard shortcut, and Lokalise Dictate Chrome extension.",
+        "Read on to get the updates in full\u00f0\u009f\u0091\u0089",
+        "With the new custom processor app, you can automate your pre- and post-translation workflow by running it as part of the upload and download process with Lokalise. Implement your custom workflow in less than 5 minutes by spinning up a pre-built processing server.Learn more here.",
+        "Speed up your translation workflow by filtering out text that shouldn't be translated directly in Figma. Skip translations for hidden text and elements you want left untranslated such as dates (without letters), time, special characters, and elements containing a single letter.",
+        "Save time spent formatting your translations by quickly shifting from upper to lower case and vice versa with a single shortcut. Simply open a translation, highlight the target text, and press Shift + F3 (or Fn + Shift + F3 for some laptops).",
+        "This new Chrome extension will help you speed up translations, allowing you to type with your voice directly into the Lokalise editor.Visit the Chrome web store listingand start using this time-saving speech-to-text tool.",
+        "We\u00e2\u0080\u0099re excited to announce that Lokalise is a Platinum Sponsor, and you can find us at booth #204 on July 11-13.",
+        "Come to say hi, and enter our raffle for a chance to win a prize! Don't miss it \u00f0\u009f\u008e\u0081",
+        "",
+        "That\u00e2\u0080\u0099s it for this month, see you next time! \u00f0\u009f\u0091\u008b",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball.",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball."
+    ]
+}

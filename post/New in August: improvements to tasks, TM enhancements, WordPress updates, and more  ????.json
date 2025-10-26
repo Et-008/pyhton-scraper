@@ -1,0 +1,27 @@
+{
+    "date": "Updated on September 16, 2022",
+    "read_time": "1 min read",
+    "author": {
+        "name": "Arun Elanthamil",
+        "url": "https://lang-q.com/author/arun-elanthamil/"
+    },
+    "title": "New in August: improvements to tasks, TM enhancements, WordPress updates, and more  ????",
+    "content": [
+        "This month, we\u00e2\u0080\u0099ve made improvements to task dashboards, and\u00a0 translation memory, launched word count in task setup, and updated the WordPress integration. Plus, we\u00e2\u0080\u0099re excited to share useful content for Git users, to make life easier.",
+        "Read on for the updates in full. ????",
+        "",
+        "Swiftly navigate andfind the tasks you needusingfiltering criteria, like task name, status, due date, and many others.",
+        "",
+        "Visualize the word count instantly before creatingtasksand match translation volume per language with translator availability to ensure translations are always completed in time.",
+        "",
+        "We've improved our Lokalise andWordPressintegration experience so you can install the plugin even when using acustomized login page.",
+        "",
+        "We\u00e2\u0080\u0099ve added two features to make inlinetranslation memorysuggestionseasier to use.When presenting a fuzzy match, it is now clear what the differences are compared to the source text. We now also show which translation memory the match is coming from, to give translators additional context.",
+        "",
+        "One for the Git users among us! In this article we discuss the best Git commands to utilize in your day-to-day work toincrease efficiency.We cover some examples and talk about the usage of these commands, so hold on tight. Learn morehere.",
+        "That\u00e2\u0080\u0099s it for August, see you next month! ????",
+        "Follow us onLinkedIn,Twitter, andFacebookfor more frequent updates.",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball.",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball."
+    ]
+}

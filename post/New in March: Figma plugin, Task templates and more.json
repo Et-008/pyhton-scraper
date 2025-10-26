@@ -1,0 +1,36 @@
+{
+    "date": "Updated on September 16, 2022",
+    "read_time": "4 min read",
+    "author": {
+        "name": "Mohammad Ibrahim",
+        "url": "https://lang-q.com/author/mohammad-ibrahim/"
+    },
+    "title": "New in March: Figma plugin, Task templates and more",
+    "content": [
+        "From little tweaks to improve the performance to new integrations, please spend a minute scrolling through our current update.",
+        "",
+        "With this Figma plugin, you can design a software or digital product or service for a global audience right away. And visa versa, you can also add translated content to your designs without going back and forth with product managers, translators and developers.",
+        "The plugin allows you to:",
+        "Learn more.",
+        "",
+        "Create sophisticated translation workflows by using custom translation statuses. This is especially relevant for the companies with complex revision & QA processes. You can create your own statuses that mirror your workflow and assign them on a string level to always be aware what stage the string is currently in. Now it is also possible to use statuses in a more automated way, e.g.:",
+        "",
+        "Here at Lokalise we always strive to automate as much work as possible. For those of you, who create translation & reviewal tasks on a daily basis, it might be time-consuming and frustrating to select task options, define the task scope and assign translators every time. Therefore, we now have a possibility of creating task templates that you can reuse to avoid manual routine.",
+        "We understand that our customers rely on ourlocalization softwarea lot and expect to see top-notch performance in order to be efficient in l10n processes. That's why we are constantly investing resources into performance improvement. During the last couple of months we have improved platform performance in various areas, such as:",
+        "Plus various other upgrades with the main focus to accelerate the delivery of projects with a huge scope of keys and translations involved.",
+        "",
+        "Integrations are an important part of Lokalise platform. We are constantly working not only on adding new integrations, but also improving the existing ones. Here are just some of the updates most recently:",
+        "We have added thefilter_archivedparameter to list keys requested in API. In addition we now allow thefilter_keysparameter to contain commas. As for the webhooks, it is now possible to regenerate the webhook tokens.",
+        "",
+        "As part of our ongoing development, we are thrilled to launch a new website and a new brand identity. We went through a full re-branding and refreshed our design to reflect our core brand values today - be simple, be unique, be better today than yesterday, collaborate and grow fast.",
+        "We hope you enjoy a more user friendly and more organized experience our website now delivers. If you have not yet browsed through,check it now.",
+        "One of the most highly-requested improvements to our Excel file import / export is to allow handling multiple languages within one .xls or .xlsx file. When importing, users will be able to specify which column contains which language values. Likewise, it will be possible to export each language as a separate column.",
+        "We continue to increase the number of out-of-the-box integrations available. Our next target is the most widely used CMS in the world \u00e2\u0080\u0093 WordPress. Sync your WordPress content with Lokalise in a couple of clicks!",
+        "Want to make a new feature or improvement suggestion? Visitour vote page\u00e2\u0080\u0093 a place to post, vote, discuss and share ideas.",
+        "We are introducing a special initiative for recently impacted businesses. If you are in the travel or hospitality industry, please get in touch with us.",
+        "If you have questions about any updates, reach out to Lokalise customer support.",
+        "We are here to help you.",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball.",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball."
+    ]
+}

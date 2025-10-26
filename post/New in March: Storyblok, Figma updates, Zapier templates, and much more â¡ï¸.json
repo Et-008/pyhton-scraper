@@ -1,0 +1,35 @@
+{
+    "date": "Updated on October 2, 2024",
+    "read_time": "3 min read",
+    "author": {
+        "name": "Arun Elanthamil",
+        "url": "https://lang-q.com/author/arun-elanthamil/"
+    },
+    "title": "New in March: Storyblok, Figma updates, Zapier templates, and much more \u00e2\u009a\u00a1\u00ef\u00b8\u008f",
+    "content": [
+        "Spring is the perfect time to bring in the new. At Lokalise, we\u00e2\u0080\u0099re kicking the season off with updated integrations and new product features. But one thing remains constant: we are ranked the #1 localization software by G2 for the 7th straight quarter.",
+        "",
+        "With the newStoryblok integration, you can seamlessly manage all of your localized content across websites, mobile apps, help desks, e-commerce, and more.Here are the instructionsto set it up.",
+        "",
+        "We\u00e2\u0080\u0099ve upgraded theLokalise plugin for Figma. Now you cancreate and share duplicate read-only pagesto allow marketing and other teams to preview pages in different languages or quickly hand overtranslation managementkeys to developers.",
+        "Additionally, you canset character limitsto ensure translations follow design guidelines,customize key namesto fit your naming conventions, managetranslation keyseffectively for better organization, and view thelast push/pull display, so you are always working on the latest version.",
+        "",
+        "Set character limitsbetweenAdobe XDand Lokalise to make sure your translations never go over set lengths. Plus, customize the key names pushed to Lokalise to follow your usual naming conventions.",
+        "",
+        "Do you useTrello, Slack, Dropbox, or Google Drive? If the answer is yes, you can now leverageZap templatesand instantly connect Lokalise to any of these tools. You can always create your own Zaps to connect with 1000s of other tools available through Zapier, as well.",
+        "",
+        "We keep enhancing ourAPI. This month, we've added a new parameter to translation objects, so you can get more context and know if an object is part of ongoing tasks. Moreover, you can now leverage theLokalise APIto automatically create translation orders using team credit.",
+        "",
+        "Leverage all the capabilities of the Lokalise API usingElixir SDK. Use our Elixir library to programmatically manage your Lokalise projects, import and export translation files, and much more.",
+        "",
+        "And we are not stopping there. Other improvements allow you to:",
+        "",
+        "For yet another quarter, we have been recognized as leaders in localization,CAT tools, and translation management software byG2.",
+        "We were awardedBest Support,Best Usability,Best Relationship, to name but a few.",
+        "All this is thanks to our customers, large and small, who are movers and shakers and money makers in every sector. ????",
+        "And we\u00e2\u0080\u0099re actively hiring people across the board to continue growing and delivering on all fronts. Head over to ourcareers pageand help us out by spreading the word.",
+        "That\u00e2\u0080\u0099s all for now. Goodbye winter and we\u00e2\u0080\u0099ll see you all again next month!",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball.",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball."
+    ]
+}

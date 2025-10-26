@@ -1,0 +1,28 @@
+{
+    "date": "Updated on September 16, 2022",
+    "read_time": "1 min read",
+    "author": {
+        "name": "Mohammad Ibrahim",
+        "url": "https://lang-q.com/author/mohammad-ibrahim/"
+    },
+    "title": "New in January: Updates to glossary navigation, plus enhancements to the WordPress app & OTA services",
+    "content": [
+        "This month, we\u00e2\u0080\u0099ve made improvements to glossary navigation, and introduced WordPress Advanced Custom Fields. Plus, we\u00e2\u0080\u0099ve upgraded our OTA services to benefit iOS and Android app users.",
+        "Read on to get the updates in full.",
+        "",
+        "You can now filter and sortglossary terms, and also perform case sensitive searches. This makes finding the terms you are looking for in the glossary faster.",
+        "",
+        "If you are using Advanced Custom Fields inWordPress, you can now easily import and translate your content in Lokalise.",
+        "",
+        "Our OTA services have been upgraded to use a global CDN for high-speed delivery of translation bundles to iOS and Android app users worldwide.",
+        "",
+        "Built by ContentQuo.Continuously sync projects and exchange translations between ContentQuo and Lokalise to automate your quality management process.",
+        "Built by Pravin ChaudharyConnect your Pimcore account with Lokalise to quickly import, export, and translate data objects and documents.",
+        "Built by Daan VansteenhuyseMake sure the whole team is on the same page by triggering automatic notifications in Discord channels every time a change happens in Lokalise.",
+        "That\u00e2\u0080\u0099s it for January, see you next month!",
+        "If you\u00e2\u0080\u0099ve missed any of the new stuff we\u00e2\u0080\u0099ve been releasing each month, you can catch up on the latest releaseshere.",
+        "Follow us onLinkedIn,Twitter, andFacebookfor more frequent updates.",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball.",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball."
+    ]
+}

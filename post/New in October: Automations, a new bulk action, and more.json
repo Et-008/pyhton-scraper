@@ -1,0 +1,33 @@
+{
+    "date": "Updated on September 29, 2023",
+    "read_time": "3 min read",
+    "author": {
+        "name": "Arun Elanthamil",
+        "url": "https://lang-q.com/author/arun-elanthamil/"
+    },
+    "title": "New in October: Automations, a new bulk action, and more",
+    "content": [
+        "Productivity is not just about doing more in less time. It\u00e2\u0080\u0099s also about having enough bandwidth to focus on the things that truly matter. Automating as much as possible will free up a lot of your time, and that\u00e2\u0080\u0099s where Lokalise excels.",
+        "With some very exciting features coming in November, we would like to announce the following features and updates today.",
+        "",
+        "WithAutomations, automated workflows in Lokalise are brought to the next level. Choose the settings and conditions you want in order to create custom workflows for your localization team. Trigger action chains like applyingmachine translation,translation memories,pseudolocalization, and others, based on changes in any language in the project. Keep all team members in the loop and ensure the best environment forcontinuous localization.",
+        "",
+        "Bulk actionsallow users to save a lot of time when they have to perform mass actions with keys or translations. We have now added one of the most requested bulk actions: settingcharacter limitsfor selected keys at scale. Simply select the keys, open up a bulk menu, choose the \u00e2\u0080\u009cCharacter limit: set/unset\u00e2\u0080\u009d action and type a number in the character limit field.",
+        "",
+        "We are focused on continuously improving the performance of our app. The most recent changes relate to all the bulk operations that are carried out on translations, e.g. merging branches, updating translations in bulk, Automations, etc. These enhancements will greatly benefit teams dealing with large-scaletranslation and localizationprojects, making the process much more efficient. After extensive testing, we concluded that our users can now anticipate a fivefold improvement in speed across the entire Lokalise platform. In some specific instances, we've even registered speed improvements 25x higher than previous levels. If you manage a high volume of projects it\u00e2\u0080\u0099s time to buckle up and enjoy the ride.",
+        "",
+        "We are upgrading the workflow for all of the existing content-type integrations: WordPress, Contentful, Intercom Articles, Zendesk Guide, etc. Refreshing content from third-party systems will become more straightforward. In addition, we are introducing a filter and search functionality. Stay tuned \u00e2\u0080\u0093 the content integrations page is getting a facelift very soon.",
+        "",
+        "Customers often useJirasoftware together with Lokalise to keep track of localization requests or bugs. Our currentJira integrationallows users to programmatically create Jira issues based on received events. The update will enable the customization of many other workflows involving Jira and Lokalise. With translation activities integrated in Jira, teams will be able to access project information from a single workspace. All team members are kept in the loop and under one roof.",
+        "",
+        "Today @ 5 PM CET (11 AM EST), we\u00e2\u0080\u0099re organizing alive webinarwithMartina Russo, the founder of Moving Words. Martina\u00e2\u0080\u0099s been helping SaaS and B2B clients, digital marketing companies, and action sports brands to scale across markets since 2010.",
+        "The recording will be available \u00e2\u0080\u0093 in order to get it, justregisterfor the event.",
+        "In September, Martina caused quite a stir on LinkedIn when she shared a post talking about why translation and localization software 'standards' in 2020 suck.",
+        "Please also share this with those in the know.",
+        "\u00e2\u0080\u008bHands up if you know talented developers, engineers, marketers, product or sales specialists. Or perhaps you are one of them? Spread the word or apply yourself, there are over 15+open positionsat Lokalise",
+        "Want to get updates on Lokalise, whether it\u00e2\u0080\u0099s new knowledge articles, blog posts, product updates, or maintenance announcements? Follow us onTwitterandLinkedin.",
+        "We hope you\u00e2\u0080\u0099ll enjoy these new features, and until next time!",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball.",
+        "Alex is Product lead at Lokalise, a tech enthusiast, and co-founder of an amateur football league. He has helped many customers to make improvements to their localization workflows and has become Lokalise\u00e2\u0080\u0099s product guru. In his free time, he enjoys travelling, playing football, and basketball."
+    ]
+}
